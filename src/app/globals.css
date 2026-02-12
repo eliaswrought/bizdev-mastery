@@ -1,26 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #0a0a0a;
+  --foreground: #ededed;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
 }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #171717; }
+::-webkit-scrollbar-thumb { background: #404040; border-radius: 3px; }
+
+/* Prose-like content styling */
+.lesson-content h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: #f5f5f5; }
+.lesson-content h2 { font-size: 1.25rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.75rem; color: #e5e5e5; }
+.lesson-content h3 { font-size: 1.1rem; font-weight: 600; margin-top: 1.25rem; margin-bottom: 0.5rem; color: #d4d4d4; }
+.lesson-content p { margin-bottom: 0.75rem; line-height: 1.7; color: #a3a3a3; }
+.lesson-content ul, .lesson-content ol { margin-bottom: 0.75rem; padding-left: 1.5rem; color: #a3a3a3; }
+.lesson-content li { margin-bottom: 0.35rem; line-height: 1.6; }
+.lesson-content strong { color: #e5e5e5; }
+.lesson-content blockquote { border-left: 3px solid #7c3aed; padding-left: 1rem; margin: 1rem 0; color: #a78bfa; font-style: italic; }
+.lesson-content table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.lesson-content th { text-align: left; padding: 0.5rem; border-bottom: 2px solid #404040; color: #e5e5e5; font-weight: 600; }
+.lesson-content td { padding: 0.5rem; border-bottom: 1px solid #262626; color: #a3a3a3; }
+.lesson-content code { background: #1e1e1e; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.9em; color: #a78bfa; }
